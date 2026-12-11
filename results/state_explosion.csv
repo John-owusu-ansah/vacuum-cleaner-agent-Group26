@@ -1,0 +1,6 @@
+grid,states,formula,build_time_s,peak_memory_MB,built
+2x2,64,4 x 2^4,0.215,0.02,True
+3x3,4608,9 x 2^9,0.227,2.96,True
+4x4,1048576,16 x 2^16,46.049,n/a,True
+5x5,838860800,25 x 2^25,n/a,n/a,False
+6x6,2473901162496,36 x 2^36,n/a,n/a,False

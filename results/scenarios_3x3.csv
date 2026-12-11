@@ -1,0 +1,9 @@
+scenario,success,steps,score,clean_%
+"all dirty, start (0,0)",True,17,82.0,100.0
+already clean,True,0,0.0,100.0
+one dirty tile (far corner),True,5,6.0,100.0
+two dirty tiles (opposite corners),True,6,16.0,100.0
+"all dirty, corner start (0, 0)",True,17,82.0,100.0
+"all dirty, corner start (0, 2)",True,17,82.0,100.0
+"all dirty, corner start (2, 0)",True,17,82.0,100.0
+"all dirty, corner start (2, 2)",True,17,82.0,100.0

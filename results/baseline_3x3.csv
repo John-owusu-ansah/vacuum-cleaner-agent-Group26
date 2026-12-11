@@ -1,0 +1,3 @@
+agent,episodes,success_rate_%,avg_steps,avg_score,avg_clean_%,total_misses
+table-driven,4608,100.0,9.81,39.69,100.0,0
+random,23040,25.4,91.78,-40.4,86.5,0
