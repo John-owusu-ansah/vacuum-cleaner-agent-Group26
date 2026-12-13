@@ -7,7 +7,7 @@ A Python implementation of a table-driven rational agent operating inside a 2D g
 - **Elnathan** — Environment Design & Boundary Testing (`src/vacuum_env.py`, `tests/test_env.py`)
 - **Bella** — Percept-Sequence Lookup Table (`src/lookup_table.py`)
 - **Nathan** — Table-Driven Agent Logic (`src/agent.py`)
-- **Bernard** — Simulation Runner & Documentation (`main.py`, `docs/`, `README.md`)
+- **Ebenezer** — Simulation Runner & Documentation (`main.py`, `docs/`, `README.md`)
 
 ## Project Structure
 ```text
